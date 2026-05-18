@@ -1,0 +1,17 @@
+###
+GET http://localhost:8080/api/movies
+
+###
+GET http://localhost:8080/api/movies/1
+
+###
+POST http://localhost:8080/api/movies
+Content-Type: application/json
+
+{
+    "title": "El perfume",
+    "director": "El que la dirigió",
+    "genre": "Drama",
+    "year_released": "1997",
+    "imdb_score": "8.0"
+}
